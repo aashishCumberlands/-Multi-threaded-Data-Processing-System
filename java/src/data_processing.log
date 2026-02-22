@@ -1,0 +1,90 @@
+Feb 22, 2026 1:07:52 PM DataProcessingSystem setupLogging
+INFO: Logging initialized.
+Feb 22, 2026 1:07:53 PM DataProcessingSystem main
+INFO: Data Processing System starting...
+Feb 22, 2026 1:07:53 PM SharedQueue addTask
+INFO: Task added to queue: Task-1
+Feb 22, 2026 1:07:53 PM SharedQueue addTask
+INFO: Task added to queue: Task-2
+Feb 22, 2026 1:07:53 PM SharedQueue addTask
+INFO: Task added to queue: Task-3
+Feb 22, 2026 1:07:53 PM SharedQueue addTask
+INFO: Task added to queue: Task-4
+Feb 22, 2026 1:07:53 PM SharedQueue addTask
+INFO: Task added to queue: Task-5
+Feb 22, 2026 1:07:53 PM SharedQueue addTask
+INFO: Task added to queue: Task-6
+Feb 22, 2026 1:07:53 PM SharedQueue addTask
+INFO: Task added to queue: Task-7
+Feb 22, 2026 1:07:53 PM SharedQueue addTask
+INFO: Task added to queue: Task-8
+Feb 22, 2026 1:07:53 PM SharedQueue addTask
+INFO: Task added to queue: Task-9
+Feb 22, 2026 1:07:53 PM SharedQueue addTask
+INFO: Task added to queue: Task-10
+Feb 22, 2026 1:07:53 PM SharedQueue addTask
+INFO: Task added to queue: Task-11
+Feb 22, 2026 1:07:53 PM SharedQueue addTask
+INFO: Task added to queue: Task-12
+Feb 22, 2026 1:07:53 PM SharedQueue shutdown
+INFO: SharedQueue has been shut down.
+Feb 22, 2026 1:07:53 PM Worker run
+INFO: Worker-2 started.
+Feb 22, 2026 1:07:53 PM Worker run
+INFO: Worker-4 started.
+Feb 22, 2026 1:07:53 PM Worker run
+INFO: Worker-1 started.
+Feb 22, 2026 1:07:53 PM Worker run
+INFO: Worker-3 started.
+Feb 22, 2026 1:07:53 PM SharedQueue getTask
+INFO: Task retrieved from queue: Task-1
+Feb 22, 2026 1:07:53 PM SharedQueue getTask
+INFO: Task retrieved from queue: Task-2
+Feb 22, 2026 1:07:53 PM SharedQueue getTask
+INFO: Task retrieved from queue: Task-3
+Feb 22, 2026 1:07:53 PM SharedQueue getTask
+INFO: Task retrieved from queue: Task-4
+Feb 22, 2026 1:07:53 PM SharedResults addResult
+INFO: Result stored: Worker-4 processed 'Task-2' | Data: NETWORK_PACKET_BETA_2 | Time: 880ms
+Feb 22, 2026 1:07:53 PM SharedQueue getTask
+INFO: Task retrieved from queue: Task-5
+Feb 22, 2026 1:07:54 PM SharedResults addResult
+INFO: Result stored: Worker-2 processed 'Task-1' | Data: SENSOR_READING_ALPHA_1 | Time: 1278ms
+Feb 22, 2026 1:07:54 PM SharedQueue getTask
+INFO: Task retrieved from queue: Task-6
+Feb 22, 2026 1:07:54 PM SharedResults addResult
+INFO: Result stored: Worker-1 processed 'Task-3' | Data: LOG_ENTRY_GAMMA_3 | Time: 1669ms
+Feb 22, 2026 1:07:54 PM SharedQueue getTask
+INFO: Task retrieved from queue: Task-7
+Feb 22, 2026 1:07:54 PM SharedResults addResult
+INFO: Result stored: Worker-4 processed 'Task-5' | Data: TELEMETRY_EPSILON_5 | Time: 964ms
+Feb 22, 2026 1:07:54 PM SharedQueue getTask
+INFO: Task retrieved from queue: Task-8
+Feb 22, 2026 1:07:55 PM SharedResults addResult
+INFO: Result stored: Worker-3 processed 'Task-4' | Data: TRANSACTION_DELTA_4 | Time: 1995ms
+Feb 22, 2026 1:07:55 PM SharedQueue getTask
+INFO: Task retrieved from queue: Task-9
+Feb 22, 2026 1:07:55 PM SharedResults addResult
+INFO: Result stored: Worker-2 processed 'Task-6' | Data: METRIC_ZETA_6 | Time: 1221ms
+Feb 22, 2026 1:07:55 PM SharedQueue getTask
+INFO: Task retrieved from queue: Task-10
+Feb 22, 2026 1:07:55 PM SharedResults addResult
+INFO: Result stored: Worker-4 processed 'Task-8' | Data: PAYLOAD_THETA_8 | Time: 1032ms
+Feb 22, 2026 1:07:55 PM SharedQueue getTask
+INFO: Task retrieved from queue: Task-11
+Feb 22, 2026 1:07:55 PM SharedResults addResult
+INFO: Result stored: Worker-3 processed 'Task-9' | Data: RECORD_IOTA_9 | Time: 927ms
+Feb 22, 2026 1:07:55 PM SharedQueue getTask
+INFO: Task retrieved from queue: Task-12
+Feb 22, 2026 1:07:56 PM SharedResults addResult
+INFO: Result stored: Worker-1 processed 'Task-7' | Data: SIGNAL_ETA_7 | Time: 1390ms
+Feb 22, 2026 1:07:56 PM SharedResults addResult
+INFO: Result stored: Worker-2 processed 'Task-10' | Data: STREAM_KAPPA_10 | Time: 1197ms
+Feb 22, 2026 1:07:56 PM SharedResults addResult
+INFO: Result stored: Worker-4 processed 'Task-11' | Data: EVENT_LAMBDA_11 | Time: 1012ms
+Feb 22, 2026 1:07:57 PM SharedResults addResult
+INFO: Result stored: Worker-3 processed 'Task-12' | Data: BATCH_MU_12 | Time: 1888ms
+Feb 22, 2026 1:07:57 PM SharedResults writeToFile
+INFO: Results successfully written to file: results_output.txt
+Feb 22, 2026 1:07:57 PM DataProcessingSystem main
+INFO: Data Processing System finished successfully.

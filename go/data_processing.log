@@ -1,0 +1,47 @@
+2026/02/22 13:11:17.175910 Data Processing System starting...
+2026/02/22 13:11:17.176465 Task added to queue: Task-1
+2026/02/22 13:11:17.176465 Task added to queue: Task-2
+2026/02/22 13:11:17.176465 Task added to queue: Task-3
+2026/02/22 13:11:17.176465 Task added to queue: Task-4
+2026/02/22 13:11:17.176465 Task added to queue: Task-5
+2026/02/22 13:11:17.176465 Task added to queue: Task-6
+2026/02/22 13:11:17.176465 Task added to queue: Task-7
+2026/02/22 13:11:17.176465 Task added to queue: Task-8
+2026/02/22 13:11:17.176465 Task added to queue: Task-9
+2026/02/22 13:11:17.176465 Task added to queue: Task-10
+2026/02/22 13:11:17.176974 Task added to queue: Task-11
+2026/02/22 13:11:17.176974 Task added to queue: Task-12
+2026/02/22 13:11:17.176974 Worker-4 STARTED - Ready to process tasks.
+2026/02/22 13:11:17.176974 Worker-1 STARTED - Ready to process tasks.
+2026/02/22 13:11:17.176974 Worker-2 STARTED - Ready to process tasks.
+2026/02/22 13:11:17.176974 Worker-3 STARTED - Ready to process tasks.
+2026/02/22 13:11:17.177493 Worker-4 processing task: Task-1
+2026/02/22 13:11:17.177493 Worker-2 processing task: Task-2
+2026/02/22 13:11:17.177493 Worker-1 processing task: Task-3
+2026/02/22 13:11:17.177493 Worker-3 processing task: Task-4
+2026/02/22 13:11:18.240379 Result stored: Worker-3 processed 'Task-4'
+2026/02/22 13:11:18.240379 Worker-3 processing task: Task-5
+2026/02/22 13:11:18.671124 Result stored: Worker-2 processed 'Task-2'
+2026/02/22 13:11:18.671124 Worker-2 processing task: Task-6
+2026/02/22 13:11:18.875717 Result stored: Worker-3 processed 'Task-5'
+2026/02/22 13:11:18.875717 Worker-3 processing task: Task-7
+2026/02/22 13:11:19.099852 Result stored: Worker-1 processed 'Task-3'
+2026/02/22 13:11:19.099852 Worker-1 processing task: Task-8
+2026/02/22 13:11:19.127097 Result stored: Worker-4 processed 'Task-1'
+2026/02/22 13:11:19.127097 Worker-4 processing task: Task-9
+2026/02/22 13:11:19.840459 Result stored: Worker-2 processed 'Task-6'
+2026/02/22 13:11:19.840997 Worker-2 processing task: Task-10
+2026/02/22 13:11:20.397241 Result stored: Worker-3 processed 'Task-7'
+2026/02/22 13:11:20.397241 Worker-3 processing task: Task-11
+2026/02/22 13:11:20.487937 Result stored: Worker-2 processed 'Task-10'
+2026/02/22 13:11:20.487937 Worker-2 processing task: Task-12
+2026/02/22 13:11:20.551290 Result stored: Worker-1 processed 'Task-8'
+2026/02/22 13:11:20.551290 Worker-1 COMPLETED - Processed 2 tasks total.
+2026/02/22 13:11:20.743428 Result stored: Worker-4 processed 'Task-9'
+2026/02/22 13:11:20.743428 Worker-4 COMPLETED - Processed 2 tasks total.
+2026/02/22 13:11:21.000839 Result stored: Worker-3 processed 'Task-11'
+2026/02/22 13:11:21.000839 Worker-3 COMPLETED - Processed 4 tasks total.
+2026/02/22 13:11:21.288124 Result stored: Worker-2 processed 'Task-12'
+2026/02/22 13:11:21.288484 Worker-2 COMPLETED - Processed 4 tasks total.
+2026/02/22 13:11:21.291924 Results successfully written to file: results_output.txt
+2026/02/22 13:11:21.291924 Data Processing System finished successfully.

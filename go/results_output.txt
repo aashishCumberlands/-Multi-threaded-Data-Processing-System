@@ -1,0 +1,20 @@
+========================================
+   DATA PROCESSING SYSTEM - RESULTS
+========================================
+
+1. Worker-3 processed 'Task-4' | Data: TRANSACTION_DELTA_4 | Time: 1.062s
+2. Worker-2 processed 'Task-2' | Data: NETWORK_PACKET_BETA_2 | Time: 1.493s
+3. Worker-3 processed 'Task-5' | Data: TELEMETRY_EPSILON_5 | Time: 635ms
+4. Worker-1 processed 'Task-3' | Data: LOG_ENTRY_GAMMA_3 | Time: 1.922s
+5. Worker-4 processed 'Task-1' | Data: SENSOR_READING_ALPHA_1 | Time: 1.949s
+6. Worker-2 processed 'Task-6' | Data: METRIC_ZETA_6 | Time: 1.169s
+7. Worker-3 processed 'Task-7' | Data: SIGNAL_ETA_7 | Time: 1.521s
+8. Worker-2 processed 'Task-10' | Data: STREAM_KAPPA_10 | Time: 646ms
+9. Worker-1 processed 'Task-8' | Data: PAYLOAD_THETA_8 | Time: 1.451s
+10. Worker-4 processed 'Task-9' | Data: RECORD_IOTA_9 | Time: 1.616s
+11. Worker-3 processed 'Task-11' | Data: EVENT_LAMBDA_11 | Time: 603ms
+12. Worker-2 processed 'Task-12' | Data: BATCH_MU_12 | Time: 800ms
+
+========================================
+Total results processed: 12
+========================================
